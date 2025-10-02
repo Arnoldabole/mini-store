@@ -1,0 +1,30 @@
+# API + serveur
+fastapi>=0.104,<0.116
+uvicorn[standard]>=0.24,<0.31
+
+# Modèle de données / ORM
+sqlalchemy>=2.0,<2.1
+
+# Driver PostgreSQL
+psycopg2-binary>=2.9,<2.10
+
+# Migrations DB
+alembic>=1.12,<2.0
+
+# Validation (Pydantic v1 pour compatibilité)
+pydantic>=1.10,<2.0
+email-validator>=2.0,<3.0
+
+# JWT
+python-jose[cryptography]>=3.3,<4.0
+# Ou alternativement PyJWT (comme dans votre autre projet) :
+# PyJWT>=2.8,<3.0
+
+# Hashage mots de passe
+passlib[bcrypt]>=1.7,<2.0
+
+# Variables d'environnement
+python-decouple>=3.8,<4.0
+
+# Upload fichiers
+python-multipart>=0.0,<1.0
