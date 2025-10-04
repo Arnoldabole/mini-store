@@ -8,6 +8,10 @@ services:
       POSTGRES_DB: ministore
       POSTGRES_USER: ministore
       POSTGRES_PASSWORD: password
+      # Forcer l'encodage UTF-8
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --lc-collate=C --lc-ctype=C"
+      LANG: C.UTF-8
+      LC_ALL: C.UTF-8
     volumes:
       - postgres_data:/var/lib/postgresql/data
       - ./init.sql:/docker-entrypoint-initdb.d/init.sql
